@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Sahil",
+    "age": 20,
+    "role": "Founder & CEO",
+    "salary": 35000000
+  },
+  {
+    "id": 2,
+    "name": "Virat",
+    "age": 39,
+    "role": "Cricketer",
+    "salary": 9000000
+  },
+  {
+    "id": 3,
+    "name": "Jensan Huang",
+    "age": 49,
+    "role": "CEO",
+    "salary": 19000000
+  },
+  {
+    "id": 4,
+    "name": "Elon Musk",
+    "age": 57,
+    "role": "CEO",
+    "salary": 25000000
+  }
+]
